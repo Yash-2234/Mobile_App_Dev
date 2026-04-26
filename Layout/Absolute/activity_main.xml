@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Absolute Layout Demo"
+        android:textSize="24sp"
+        android:layout_x="50dp"
+        android:layout_y="50dp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Button 1 (x=20, y=150)"
+        android:layout_x="20dp"
+        android:layout_y="150dp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Button 2 (x=180, y=300)"
+        android:layout_x="180dp"
+        android:layout_y="300dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bottom Rightish (x=100, y=500)"
+        android:layout_x="100dp"
+        android:layout_y="500dp" />
+
+</AbsoluteLayout>

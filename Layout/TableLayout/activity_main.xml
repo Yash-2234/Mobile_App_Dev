@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="1"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Header Row -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CCCCCC"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID"
+            android:textStyle="bold"
+            android:padding="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Name"
+            android:textStyle="bold"
+            android:padding="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Age"
+            android:textStyle="bold"
+            android:padding="4dp"/>
+    </TableRow>
+
+    <!-- Data Row 1 -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <TextView
+            android:text="1"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="Yash"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="22"
+            android:padding="4dp"/>
+    </TableRow>
+
+    <!-- Data Row 2 -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <TextView
+            android:text="2"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="Om"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="21"
+            android:padding="4dp"/>
+    </TableRow>
+
+    <!-- Data Row 3 -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <TextView
+            android:text="3"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="Jay"
+            android:padding="4dp"/>
+
+        <TextView
+            android:text="22"
+            android:padding="4dp"/>
+    </TableRow>
+
+</TableLayout>
